@@ -34,7 +34,7 @@ try {
 
   if (finalGrade <= minimumGrade ) { /*This line ay para madeterming if failed ba ang Final grade or passed */
     message = "Failed";
-  } else if (finalGrade >= maximumGrade){
+  } else if (finalGrade <= maximumGrade){
     message = "Passed";
   }
 
